@@ -1,4 +1,4 @@
-print("Capt. Alien: Congratulations [name] for completing your mission! You have finally found the three precious stones - Igneous, Sedimentary, and Metamorphic. Now, I'll teach you how it magical it is; it can transform to one another.")
+print("Capt. Alien: Congratulations for completing your mission! You have finally found the three precious stones - Igneous, Sedimentary, and Metamorphic. Now, I'll teach you how it magical it is; it can transform to one another.")
 print(" ")
 print("First Stone: Igneous")
 
@@ -57,14 +57,13 @@ while tries>0:
         while tries!=0:
             answer = input("Would you like to try the other options? Type 1 for Yes, 2 for No: ")
             print(" ")
-            break
         
             if answer == "1":
                 print(" ")
                 tries=tries-1
                 continue
             elif answer == "2":
-                print("Great! Now, let's move onto the next stone.")
+                print("Thank you!")
                 tries = 0
                 break
             else:
